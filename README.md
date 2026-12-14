@@ -20,7 +20,7 @@
 [comment]: <> (for more details.)
 
 
-# DogeOS Data
+# DogeOS static data repository
 
 <div
    align="center">
@@ -33,15 +33,17 @@
   </a>
 </div>
 
-This repository contains
+This resource contains
 [DogeOS](
   https://github.com/themartiancompany/dogeos)
-repository static binary data.
+static binary data.
 
 - [Logos](
     logos.md)
 - [Artworks](
     artworks.md)
+- [Authors](
+    AUTHORS.rst)
 
 ### License
 
