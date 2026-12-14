@@ -104,8 +104,10 @@ build-html:
 	  "build/index.html"; \
 	rm \
 	  -vf \
-	  "$${PWD}/build/"*.md \
-	  "$${PWD}/build/"*.rst; \
+	  "$${PWD}/build/"*".tags" \
+	  "$${PWD}/build/"*".tags.html" \
+	  "$${PWD}/build/"*".md" \
+	  "$${PWD}/build/"*".rst"; \
 
 
 build-html-md-docutils:
