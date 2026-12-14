@@ -35,7 +35,7 @@
 
 This resource contains
 [DogeOS](
-  httpss://dogeos.humaninstrumentalityproject.org)
+  https://dogeos.humaninstrumentalityproject.org)
 static binary data.
 
 - [Logos](
