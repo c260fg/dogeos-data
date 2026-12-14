@@ -26,8 +26,8 @@ the text *DogeOS* with
 *Goody*, the project's
 mascotte.
 
-Goody figures in DogeOS logo, in
-[artworks](
+Goody figures in DogeOS logo and in
+official project [artworks](
   artworks.md).
 
 <div
