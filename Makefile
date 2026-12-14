@@ -27,11 +27,12 @@
 SHELL ?= bash
 _VERSION ?= 0.0.0
 _PROJECT=dogeos
+_DATA_TYPE ?= data
 _GHPAGES_CUSTOM_DOMAIN ?= true
 _DOMAIN_ROOT ?= humaninstrumentalityproject.org
-_DOMAIN ?= $(_PROJECT).data.$(_DOMAIN_ROOT)
+_DOMAIN ?= $(_PROJECT).$(_DATA_TYPE).$(_DOMAIN_ROOT)
 _GITHUB_NS ?= themartiancompany
-_GHPAGES_HTTP_URL ?= https://$(_GITHUB_NS).github.io/$(_PROJECT)-data
+_GHPAGES_HTTP_URL ?= https://$(_GITHUB_NS).github.io/$(_PROJECT)-$(_DATA_TYPE)
 _HTTP_URL ?= https://$(_DOMAIN)
 HTML_GENERATOR ?= pandoc
 PREFIX ?= /usr/local
@@ -202,7 +203,7 @@ build-gh-pages:
 	      "gh-pages" || \
 	git \
 	  clone \
-	    "https://github.com/$(_GITHUB_NS)/$(_PROJECT)-website" \
+	    "https://github.com/$(_GITHUB_NS)/$(_PROJECT)-$(_DATA_TYPE)" \
 	    --branch \
 	      "gh-pages" \
 	    "build" || \
@@ -213,7 +214,7 @@ build-gh-pages:
 	  remote \
 	    add \
 	      "origin" \
-	      "github:$(_GITHUB_NS)/$(_PROJECT)-website" || \
+	      "github:$(_GITHUB_NS)/$(_PROJECT)-$(_DATA_TYPE)" || \
 	true; \
 	git \
 	  -C \
@@ -227,6 +228,9 @@ build-gh-pages:
 	git \
 	  add \
 	    "COPYING" \
+	    *".jpg" \
+	    *".png" \
+	    *".xcf" \
 	    *".html"; \
 	git \
  	  commit \
